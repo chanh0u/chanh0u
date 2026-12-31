@@ -18,6 +18,7 @@
 | 프로젝트 | 하는 일 |
 | :-- | :-- |
 | **[AI Orbit](https://playground.chanhou.synology.me/services/aiorbit)** | ML·LLM의 개발부터 배포, 모니터링까지 한곳에서 운영하는 플랫폼<br>`Spring Boot` `React` `Kubernetes` `vLLM` |
+| **[메소 포켓](https://playground.chanhou.synology.me/services/mesopocket)** | 메이플스토리 주간 보스 수익을 정산하고 강화 비용을 계산하는 웹 서비스 (운영 중)<br>`React` `TypeScript` `FastAPI` `MariaDB` |
 | **[RallyForm](https://playground.chanhou.synology.me/services/rallyform)** | 테니스 스윙 영상을 분석해 타점 타이밍을 음성으로 알려주는 웹앱<br>`FastAPI` `MediaPipe` `WebRTC` |
 | **[StoryTune](https://playground.chanhou.synology.me/services/storytune)** | 이야기를 장면으로 나눠 뮤직비디오로 만드는 서비스<br>`Node.js` `ComfyUI` `ffmpeg` |
 | **[HEARTLINE](https://playground.chanhou.synology.me/services/heartline)** | 관계와 대화의 맥락을 이어가는 AI 캐릭터 대화<br>`FastAPI` `PostgreSQL` `LiteLLM` |
